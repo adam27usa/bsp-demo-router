@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/vault", "destination": "https://vault-demo-site-deploy.vercel.app" },
+    { "source": "/vault/(.*)", "destination": "https://vault-demo-site-deploy.vercel.app/$1" }
+  ]
+}
